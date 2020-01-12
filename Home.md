@@ -1,6 +1,6 @@
 Welcome to the Java-Concurrency wiki!
 
-1. 
+1. ThreadLocal 
 
 2. Thread pool - Executor API
 
