@@ -4,5 +4,6 @@ Welcome to the Java-Concurrency wiki!
 
 2.
 
-3. Java Language Specification -- Java Memory Model:
+3. Thread safety visibility
+  Java Language Specification -- Java Memory Model:
   https://docs.oracle.com/javase/specs/jls/se8/html/jls-17.html#jls-17.4
