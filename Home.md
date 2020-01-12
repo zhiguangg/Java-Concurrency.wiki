@@ -1,12 +1,12 @@
 Welcome to the Java-Concurrency wiki!
 
-1. ThreadLocal 
+# ThreadLocal 
 
-2. Thread pool - Executor API
+# Thread pool - Executor API
 
-3. Thread safety visibility
-  Java Language Specification -- Java Memory Model:
-  https://docs.oracle.com/javase/specs/jls/se8/html/jls-17.html#jls-17.4
-  1) shared variables
-  2) actions
-  3) happens-before orders
+# Thread safety visibility
+  ## Java Language Specification -- Java Memory Model:
+     https://docs.oracle.com/javase/specs/jls/se8/html/jls-17.html#jls-17.4
+  ### 3.1.  shared variables
+  ### 3.2. actions
+  ### 3.3 happens-before orders
