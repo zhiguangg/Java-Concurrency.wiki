@@ -1,7 +1,7 @@
 Welcome to the Java-Concurrency wiki!
 
 # JVM Architecture
-
+[Java Virtual Machine Wikipedia Link](https://en.wikipedia.org/wiki/Java_virtual_machine)
   ![](https://upload.wikimedia.org/wikipedia/commons/d/dd/JvmSpec7.png)
 
 # 1 ThreadLocal 
