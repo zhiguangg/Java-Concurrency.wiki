@@ -1,6 +1,7 @@
 Welcome to the Java-Concurrency wiki!
 
-# JVM Memory Model
+# JVM Architecture
+
   ![](https://upload.wikimedia.org/wikipedia/commons/d/dd/JvmSpec7.png)
 
 # 1 ThreadLocal 
