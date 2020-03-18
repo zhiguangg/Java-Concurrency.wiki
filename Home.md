@@ -1,5 +1,8 @@
 Welcome to the Java-Concurrency wiki!
 
+# JVM Memory Model
+  ![](https://upload.wikimedia.org/wikipedia/commons/d/dd/JvmSpec7.png)
+
 # 1 ThreadLocal 
 
 # 2 Thread pool - Executor API
