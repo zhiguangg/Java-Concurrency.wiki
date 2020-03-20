@@ -7,7 +7,7 @@ Welcome to the Java-Concurrency wiki!
 # 1 ThreadLocal 
 
 # 2 Thread pool - Executor API
-
+   [![Thread Pool API](https://media.geeksforgeeks.org/wp-content/uploads/pool2.png)
 # 3 Thread safety visibility
   ## 3.1 Java Language Specification --
        [Java Memory Model](https://docs.oracle.com/javase/specs/jls/se8/html/jls-17.html#jls-17.4)
