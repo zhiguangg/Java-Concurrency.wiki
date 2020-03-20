@@ -10,7 +10,7 @@ Welcome to the Java-Concurrency wiki!
    [![Thread Pool API](https://media.geeksforgeeks.org/wp-content/uploads/pool2.png)
 
   ### summary
-      _**Type**_     _**Name**_                   _**Description**_
+      Type           Name                         Description
       Interface      Executor                     Top level <i>, defined execute() method
       Interface      ExecutorService              inherited Executor <i>, extended Callable, Future and close 
       Interface      ScheduledExecutorService     inherited ExecutorService, added timed task
