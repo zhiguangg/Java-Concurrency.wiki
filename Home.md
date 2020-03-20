@@ -6,7 +6,7 @@ Welcome to the Java-Concurrency wiki!
 
 # 1 ThreadLocal 
 
-# 2 Thread pool - Executor API
+# 2 Executor API
    [![Thread Pool API](https://media.geeksforgeeks.org/wp-content/uploads/pool2.png)
 
   ### summary
