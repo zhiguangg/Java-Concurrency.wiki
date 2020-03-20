@@ -14,8 +14,9 @@ Welcome to the Java-Concurrency wiki!
       Interface      Executor                     Top level <i>, defined execute() method
       Interface      ExecutorService              inherited Executor <i>, extended Callable, Future and close 
       Interface      ScheduledExecutorService     inherited ExecutorService, added timed task
-      Class          ThreadPoolExecutor            
-      Class          ScheduledThreadPoolExecutor
+      Class          ThreadPoolExecutor           The base, standard implementation 
+      Class          ScheduledThreadPoolExecutor  extends ThreadPoolExecutor, implemented ScheduledExecutorService 
+                                                  timed methods
 # 3 Thread safety visibility
   ## 3.1 Java Language Specification --
        [Java Memory Model](https://docs.oracle.com/javase/specs/jls/se8/html/jls-17.html#jls-17.4)
