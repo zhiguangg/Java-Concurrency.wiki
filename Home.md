@@ -28,5 +28,4 @@ Welcome to the Java-Concurrency wiki!
   ### 3.1.1.  shared variables
   ### 3.1.2 actions
   ### 3.1.3 happens-before orders
-  ### 3.1.4 volatile keyword: JMM happen before and sync. 1. forbid cache 2. on volatile variable, no instruction 
- rearrangement
+  ### 3.1.4 volatile keyword: JMM happen before and sync. 1. forbid cache 2. on volatile variable, no instruction rearrangement
