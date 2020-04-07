@@ -31,3 +31,10 @@ Welcome to the Java-Concurrency wiki!
   ### 3.1.4 volatile keyword: JMM happen before and sync. 1. forbid cache 2. on volatile variable, no instruction reordering
   ### 3.1.5 final keyword:
 # 4 CAS
+# 5 java.util.concurrent 
+  ##  AtomicBoolean   ## AtomicIntegerArray      ## AtomicIntegerFieldUpdater    ## AtomicReference              
+  ##  AtomicInteger   ## AtomicLongArray         ## AtomicLongFieldUpdater       ## AtomicStampedReference
+  ##  AtomicLong      ## AtomicReferenceArray    ## AtomicReferenceFiledUpdater  ## AtomicMarkableReference
+
+  ## JDK 8    DoubleAccumulator, LongAccumulator;   
+              DoubleAdder, LongAdder
