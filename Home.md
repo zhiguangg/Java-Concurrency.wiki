@@ -37,4 +37,4 @@ Welcome to the Java-Concurrency wiki!
   ##  AtomicIntegerFieldUpdater      AtomicLongFieldUpdater  AtomicReferenceFiledUpdater   
   ##  AtomicReference                AtomicStampedReference  AtomicMarkableReference
   ## JDK 8    DoubleAccumulator, LongAccumulator;   
-              DoubleAdder, LongAdder
+  ##          DoubleAdder, LongAdder
