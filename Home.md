@@ -32,9 +32,9 @@ Welcome to the Java-Concurrency wiki!
   ### 3.1.5 final keyword:
 # 4 CAS
 # 5 java.util.concurrent 
-  ##  AtomicBoolean   ## AtomicIntegerArray      ## AtomicIntegerFieldUpdater    ## AtomicReference              
-  ##  AtomicInteger   ## AtomicLongArray         ## AtomicLongFieldUpdater       ## AtomicStampedReference
-  ##  AtomicLong      ## AtomicReferenceArray    ## AtomicReferenceFiledUpdater  ## AtomicMarkableReference
-
+  ##  AtomicBoolean                  AtomicInteger           AtomicLong                    
+  ##  AtomicIntegerArray             AtomicLongArray         AtomicReferenceArray            
+  ##  AtomicIntegerFieldUpdater      AtomicLongFieldUpdater  AtomicReferenceFiledUpdater   
+  ##  AtomicReference                AtomicStampedReference  AtomicMarkableReference
   ## JDK 8    DoubleAccumulator, LongAccumulator;   
               DoubleAdder, LongAdder
