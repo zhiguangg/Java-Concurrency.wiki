@@ -38,3 +38,4 @@ Welcome to the Java-Concurrency wiki!
   ##  AtomicReference                AtomicStampedReference  AtomicMarkableReference
   ## JDK 8    DoubleAccumulator, LongAccumulator;   
   ##          DoubleAdder, LongAdder
+# Synchronization and locks
