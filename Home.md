@@ -39,6 +39,5 @@ Welcome to the Java-Concurrency wiki!
   ## JDK 8    DoubleAccumulator, LongAccumulator;   
   ##          DoubleAdder, LongAdder
 # 6 Synchronization and locks
-  spinlock
-  optimistic lock
-  perssimistic lock
+  ## spinlock,   optimistic lock,  perssimistic lock
+  ## exclusive lock vs shared lock
