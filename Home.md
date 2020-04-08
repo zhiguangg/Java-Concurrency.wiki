@@ -43,4 +43,4 @@ Welcome to the Java-Concurrency wiki!
   ## exclusive lock vs shared lock
   
   ## synchronized: characteristics: re-entry, exclusive, perssimistic 
-                   scope: class, object, 
+                   scope: class, object, lock coarsening, lock elimination
