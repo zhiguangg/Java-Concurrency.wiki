@@ -41,3 +41,6 @@ Welcome to the Java-Concurrency wiki!
 # 6 Synchronization and locks
   ## spinlock,   optimistic lock,  perssimistic lock
   ## exclusive lock vs shared lock
+  
+  ## synchronized: characteristics: re-entry, exclusive, perssimistic 
+                   scope: class, object, 
