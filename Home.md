@@ -44,3 +44,6 @@ Welcome to the Java-Concurrency wiki!
   
   ## synchronized: characteristics: re-entry, exclusive, perssimistic 
                    scope: class, object, lock coarsening, lock elimination
+  ## java.util.concurrent.locks; Lock <I>: lock(), lockInterruptibly(), tryLock(), unlock()
+     ReentrantLock extends Object implements Lock, Serializable
+     
