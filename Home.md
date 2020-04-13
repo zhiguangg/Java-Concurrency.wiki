@@ -47,5 +47,5 @@ Welcome to the Java-Concurrency wiki!
   ## java.util.concurrent.locks; Lock <I>: lock(), lockInterruptibly(), tryLock(), unlock()
      ReentrantLock extends Object implements Lock, Serializable
      ReentrantReadWriteLock
-  ## AQS (AbstractQueuedSynchronizer)
+# 7 AQS (AbstractQueuedSynchronizer)
      
