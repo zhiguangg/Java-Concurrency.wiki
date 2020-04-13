@@ -46,4 +46,6 @@ Welcome to the Java-Concurrency wiki!
                    scope: class, object, lock coarsening, lock elimination
   ## java.util.concurrent.locks; Lock <I>: lock(), lockInterruptibly(), tryLock(), unlock()
      ReentrantLock extends Object implements Lock, Serializable
+     ReentrantReadWriteLock
+  ## AQS (AbstractQueuedSynchronizer)
      
