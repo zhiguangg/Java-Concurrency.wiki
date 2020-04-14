@@ -48,4 +48,6 @@ Welcome to the Java-Concurrency wiki!
      ReentrantLock extends Object implements Lock, Serializable
      ReentrantReadWriteLock
 # 7 AQS (AbstractQueuedSynchronizer)
-     
+    acquire(), acquireShared(); tryAcquire(), tryAcquireShared(); release(), releaseShared(); 
+    tryRelease(), tryReleaseShared()
+# 8 semaphore: new Semaphore(5); acquire(), release()     
