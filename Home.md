@@ -50,4 +50,6 @@ Welcome to the Java-Concurrency wiki!
 # 7 AQS (AbstractQueuedSynchronizer)
     acquire(), acquireShared(); tryAcquire(), tryAcquireShared(); release(), releaseShared(); 
     tryRelease(), tryReleaseShared()
-# 8 semaphore: new Semaphore(5); acquire(), release()     
+# 8 semaphore: new Semaphore(5); acquire(), release(), availablePermits()
+# 9 CountDownLatch: await() - wait for counter to be 0, countdow() - counter minus one till 0     
+# 10 CyclicBarrier: await(), barrierAction()
